@@ -1,5 +1,5 @@
 {jenkins-plugin-info:pluginId=castecho}
-With this plugin you can analyse your code with a rules library.
+With this plugin you can analyse your code to check if it comply with rules selected from a large and varied library.
 
 
 
